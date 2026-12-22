@@ -3,6 +3,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "BoersenApi",
+            "request": "launch",
+            "mainClass": "src.BoersenApi",
+            "projectName": "Abschlussprogramm_b621f54d"
+        },
+        {
+            "type": "java",
+            "name": "Index",
+            "request": "launch",
+            "mainClass": "src.Index",
+            "projectName": "Abschlussprogramm_b621f54d"
+        },
+        {
+            "type": "java",
             "name": "BoersenApp starten",
             "request": "launch",
             "mainClass": "Index",
