@@ -3,6 +3,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Analyse",
+            "request": "launch",
+            "mainClass": "Analyse",
+            "projectName": "Abschlussprogramm_b621f54d"
+        },
+        {
+            "type": "java",
             "name": "Fenster starten",
             "request": "launch",
             "mainClass": "AktienFenster",
