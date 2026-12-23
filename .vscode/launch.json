@@ -3,13 +3,6 @@
     "configurations": [
         {
             "type": "java",
-            "name": "Analyse",
-            "request": "launch",
-            "mainClass": "Analyse",
-            "projectName": "Abschlussprogramm_b621f54d"
-        },
-        {
-            "type": "java",
             "name": "Fenster starten",
             "request": "launch",
             "mainClass": "AktienFenster",
@@ -21,6 +14,19 @@
             "request": "launch",
             "mainClass": "BoersenApi",
             "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Claude testen",
+            "request": "launch",
+            "mainClass": "ClaudeAPI",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Analyse testen",
+            "request": "launch",
+            "mainClass": "Analyse"
         }
     ]
 }
