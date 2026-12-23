@@ -56,14 +56,22 @@ public static String frageClaude(String json) throws Exception {
 }
 
 
+public static String leseAntwort(String json) {
+    String anfang = "\"text\":\"";
+    int start = json.indexOf(anfang) + anfang.length();
+    int ende = json.indexOf("\"}]", start);
+    String text = json.substring(start, ende);
 
+    return text
+            .replace("\\n", "\n")
+            .replace("\\\"", "\"");
+}
 
 public static void main(String[] args) throws Exception {
      double[] test = {100, 80, 120, 110};
     String frage = baueFrage("Testfirma", test);
     String json = baueJson(frage);
     String antwort = frageClaude(json);
-    System.out.println(antwort);
-}
+System.out.println(leseAntwort(antwort));}
 
 }
