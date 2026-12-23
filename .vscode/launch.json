@@ -3,23 +3,16 @@
     "configurations": [
         {
             "type": "java",
-            "name": "BoersenApi",
+            "name": "Fenster starten",
             "request": "launch",
-            "mainClass": "src.BoersenApi",
-            "projectName": "Abschlussprogramm_b621f54d"
+            "mainClass": "AktienFenster",
+            "envFile": "${workspaceFolder}/.env"
         },
         {
             "type": "java",
-            "name": "Index",
+            "name": "API testen",
             "request": "launch",
-            "mainClass": "src.Index",
-            "projectName": "Abschlussprogramm_b621f54d"
-        },
-        {
-            "type": "java",
-            "name": "BoersenApp starten",
-            "request": "launch",
-            "mainClass": "Index",
+            "mainClass": "BoersenApi",
             "envFile": "${workspaceFolder}/.env"
         }
     ]

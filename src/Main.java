@@ -1,4 +1,4 @@
-package src;
+
 import java.util.HashMap;
 public class Main {
         HashMap<String, String> auswahlAktienHashMap = new HashMap<>();
